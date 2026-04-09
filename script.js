@@ -1,0 +1,15 @@
+var text1=document.querySelector('#text1')
+var btn1=document.querySelector('#btn1')
+var text2=document.querySelector('#text2')
+var btn2=document.querySelector('#btn2')
+btn1.addEventListener('click',()=>{
+    text1.innerHTML="Consistency is the key"
+    text1.style.background="blue"
+    text1.style.color="white"
+})
+btn2.addEventListener('click',()=>{
+    text2.innerHTML="Hard work never fails"
+    text2.style.background="green"
+    text2.style.color="white"
+
+}) 
